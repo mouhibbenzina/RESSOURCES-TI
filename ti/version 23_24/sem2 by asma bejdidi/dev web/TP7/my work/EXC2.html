@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC2</title>
+</head>
+<body>
+    <form>
+        <label for="countries">Pays:</label>
+        <select id="countries">
+            <option value="Tunisia">Tunisia</option>
+            <option value="France">France</option>
+            <option value="Canada">Canada</option>
+        </select>
+        <br><br>
+        <label for="cities">Ville:</label>
+        <select id="cities">
+        </select>
+    </form>
+
+    <script>
+        var citiesByCountry = {
+            Tunisia: ["Tunis", "Ben Arous", "Manouba", "Ariana"],
+            France: ["Paris", "Marseille", "Lyon", "Toulouse"],
+            Canada: ["Toronto", "Montreal", "Vancouver", "Calgary"]
+        };
+
+        var countrySelect = document.getElementById("countries");
+        var citySelect = document.getElementById("cities");
+
+        function updateCities() {
+            var selectedCountry = countrySelect.value;
+            citySelect.innerHTML = "";
+            citiesByCountry[selectedCountry].forEach(city => {
+                var option = document.createElement("option");
+                option.text = city;
+                citySelect.add(option);
+            });
+        }
+
+        countrySelect.onchange = updateCities;
+        window.onload = updateCities;
+    </script>
+</body>
+</html>

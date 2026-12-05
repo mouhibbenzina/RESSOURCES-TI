@@ -1,0 +1,67 @@
+#include <stdio.h>
+#include <stdlib.h>
+int choix;
+int x,y,z;
+
+/* run this program using the console pauser or add your own getch, system("pause") or input loop */
+/*==========================================fonction trois nombre=====================================*/
+printf("donner un entier :");
+scanf("%d",&a);
+printf("donner un entier :");
+scanf("%d",&b);
+printf("donner un entier :");
+scanf("%d",&c);;
+/*==========================================fonction somme=====================================*/
+ int somme(int a , int b , int c)
+ return a+b+c;
+ /*==========================================fonction produit=====================================*/
+ int produit( int a, int b , int c)
+ return a*b*c;
+/*==========================================fonction maximum=====================================*/
+  int maximum(int a, int b)
+   if (a<b)
+    return b
+   else 
+    return a
+/*==========================================fonction minimum=====================================*/
+int minimum(int a, int b)
+if (a<b)
+    return a
+   else 
+    return b ;
+ 
+
+int main(int argc, char *argv[]) {
+	for(;;)
+	
+	printf("|=========================================================|\n");
+	printf("| 0. saisie des tris nombre                               |\n");
+	printf("|1. calcule somme                                         |\n");
+	printf("|2. calcule produit                                       |\n");
+	printf("|3. afficher le maximum des trois chiffres                |\n");
+	printf("|4.afficher le minimum des trois chiffres                 |\n");
+	printf("|=========================================================|\n");
+	
+	printf("taper votre choix: ");
+	scanf("%d",&choix);
+	switch (choix)
+	case 0:printf("donner un entier :");
+             scanf("%d",&a);
+           printf("donner un entier :");
+             scanf("%d",&b);
+           printf("donner un entier :");
+             scanf("%d",&c);
+			 break;
+	case 1:printf("la somme des trois nombre est %d :",somme(x,y,z));
+	         break;
+	case 2:printf("le produit des trois nombre est %d :",produit(x,y,z));
+	         break;
+	case 3:printf("le maximum des trois nombre est %d :",maximum(maximum(x,y),z));
+	         break;
+ 	case 4:printf("le minimum des trois nombre est %d :",minimum(minimum(x,y),z));
+	         break;           
+    case 5;
+	        break;
+	default : printf("choix incorrect") ;
+	 
+	

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>challenge 3</title>
+</head>
+<script>
+    function accum(){
+        var ch1 = document.getElementById('ch').value;
+        var i = 0;
+        var ch2 = ch1.charAt(0).toUpperCase();
+
+        if(ch1.length == 1){
+            alert(ch2);
+        }
+        else{
+            while(i < ch1.length){
+                i += 1;
+                ch2 = ch2 + "-" + ch1.charAt(i).toUpperCase();
+                for(var j = i; j > 0 ;j--){
+                    ch2 +=  ch1.charAt(i).toLowerCase();
+                }
+            }
+        }
+        alert(ch2.substring(0,ch2.length-1));
+        }
+</script>
+<style>
+   body{
+    background-color: #102C57;
+    margin-top: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+   form{
+    background-color: #DAC0A3;
+    color: #102C57;
+    width: 500px;
+    height: 200px;
+    padding-top: 100px;
+    font-size: x-large;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 20px;
+   }
+   input{
+    background-color: #102C57;
+    border: #102C57;
+    border-radius: 5px;
+    height: 30px;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+   }
+   button{
+    background-color: #102C57;
+    border: #102C57;
+    border-radius: 5px;
+    height: 30px;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+   }
+</style>
+<body>
+    <center>
+        <form>
+                Saisir la chaine:<input type="text" id="ch">
+            <br>
+            <br>
+            <button onclick="accum()">Accum</button>
+        </form>
+    </center>
+</body>
+</html>

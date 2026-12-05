@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onkeypress="police(event)">
+    <p style="font-size: 10pt;" id="para">
+        Hello World
+    </p>
+    <script>
+            function police(event){
+            var paraElement = document.getElementById("para");
+            var para = paraElement.innerHTML;
+            var parasize = parseInt(paraElement.style.fontSize); // Parse fontSize as integer
+            if(event.key === ' '){
+                parasize += 1;
+            }
+            if(parasize > 48){
+                parasize = 10;
+            }
+            paraElement.style.fontSize = parasize + "pt";
+            paraElement.innerHTML = para + " avec la taille " + paraElement.style.fontSize;
+        }
+    </script>
+</body>
+</html>

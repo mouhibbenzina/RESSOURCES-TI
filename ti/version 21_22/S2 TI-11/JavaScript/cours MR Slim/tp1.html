@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+
+    </style>
+</head>
+<body>
+    <label><input type="number" id="a" placeholder="0"></label>
+    <select id="opr">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+    </select>
+    <label><input type="number" id="b" placeholder="0"></label>
+    <button onclick="calculer()">=</button>
+    <label><input disabled="" type="text" id="c" placeholder="0"></label>
+    <script>
+        var obj = document.getElementById('a');
+        var o2 = document.getElementsByTagName('input');
+        console.log(o2);
+        function calculer() {
+            var a = parseInt(document.getElementById('a').value);
+            var b = parseInt(document.getElementById('b').value);
+            opr = document.getElementById('opr');
+            /*if(opr.value == '+'){
+                c = a + b;
+            }
+            else if(opr.value == '-'){
+                c = a - b;
+            }
+            else if(opr.value == '*'){
+                c = a * b;
+            }
+            else{
+                c = a / b;
+            }*/
+            c = eval(a + opr.value + b);
+            document.getElementById('c').value = c;
+        }
+    </script>
+</body>
+</html>

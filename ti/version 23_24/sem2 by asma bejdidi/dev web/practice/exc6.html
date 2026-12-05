@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC6</title>
+</head>
+<body>
+    <script>
+        function classe(note1) {
+            var note = parseFloat(prompt("Donner la 2eme note:"));
+            var s = 0;
+            var moy = 0; //moy des notes
+            var p = 0;
+            var i = 1;
+            var max = 0;
+            var min = 20;
+            var sup = 0;
+
+            if (note1 >= 0) {
+                if (note1 > 10) {
+                    sup = 1;
+                }
+                while (note >= 0 && note <= 20) {
+                    i++; //nbr des notes total
+                    s += note;
+                    if (note > 10) {
+                        sup++; //nbr des notes sup a 10
+                    }
+                    if (note > max) {
+                        max = note;
+                    }
+                    if (note < min) {
+                        min = note;
+                    }
+                    note = parseFloat(prompt("Donner la note suivante:"));
+                }
+            }
+            moy = s / i;
+            p = (sup / i) * 100; //pourcentage
+            return "La moyenne est: " + moy + "<br> Le pourcentage est: " + p + "<br> La meilleur note est :" + max + "<br>La pire note est :" + min;
+        }
+        var note1 = parseFloat(prompt("Donner la 1ere note:"));
+        document.write(classe(note1));
+    </script>
+</body>
+</html>

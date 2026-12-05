@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC2 MOY</title>
+</head>
+<body>
+    <script>
+        function calculerMoyenne() {
+        var total = 0;
+        var n = 0;
+        var note = parseFloat(prompt("Entrez une note:"));
+        while (note >= 0) {
+            total += note;
+            n++;
+            var note = parseFloat(prompt("Entrez une note (entrez un nombre négatif pour arrêter) :"));
+        }
+        if (n > 0) {
+            var moyenne = total / n;
+            document.write("La moyenne des notes est : " + moyenne);
+        }
+    }
+    calculerMoyenne();
+    </script>
+</body>
+</html>

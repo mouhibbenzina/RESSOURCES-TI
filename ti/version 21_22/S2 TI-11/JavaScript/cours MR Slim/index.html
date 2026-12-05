@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="">
+        <meta name="author" content="">
+        <title>Home</title>
+    </head>
+    <body>
+        <h1>Inner HTML</h1>
+        <div id="myzone"></div>
+        <button onClick="write_html()">Write HTML</button>
+        <button onClick="write_text()">Write Text</button>
+        <script>
+            function write_html() {
+                var myzone = document.getElementById("myzone");
+                myzone.innerHTML = "<h1>Hello World</h1>";
+            }
+            function write_text() {
+                var myzone = document.getElementById("myzone");
+                myzone.textContent = "<h1>Hello World</h1>";
+            }
+        </script>
+    </body>
+</html>

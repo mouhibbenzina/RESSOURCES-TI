@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC2</title>
+</head>
+<script lang="javascript">
+    function calcul(){
+        date = new Date();
+        dnaiss = document.getElementById('date').value;
+        date2 = new Date(dnaiss);
+        year = date2.getFullYear(); 
+        if( year > date.getFullYear()){
+            alert("Erreur: Vérifier votre format de date");
+        }
+        else{
+            age = date.getFullYear() - date2.getFullYear();
+        if(date2.getMonth() > date.getMonth() || (date2.getMonth() == date.getMonth() && date2.getDate() > date.getDate())){
+            age--;
+        }
+        document.getElementById('p').innerHTML = age.toString();
+        }
+    }
+</script>
+<body>
+    Date de naissance YYYY-MM-DD: <input type="text" id="date">
+    <br>
+    <input type="button" onclick="calcul()" value="Calculer">
+    <p id="p"></p>
+</body>
+</html>

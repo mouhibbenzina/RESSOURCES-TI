@@ -1,0 +1,140 @@
+<!DOCTYPE HTML>
+<html lang="fr"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
+<title>jeu du taquin</title>
+<style>
+div#jeu {
+margin: 0 auto 0 auto;
+width: 500px;
+}
+img.image{
+width: 100px;
+height: 100px;
+}
+div.row{
+float: left;
+margin: 0;
+padding: 0;
+}
+hr {
+clear: both;
+visibility: hidden;
+margin: 0;
+padding: 0;
+}
+</style>
+<script language="javascript">
+/* on mémorise l'emplacement de la case vide */
+var elig = 4; //indice ligne de la classe vide
+var ecol = 4; //indice colonne de la classe vide
+var nbclicks = 0; //nbr de cliques
+/* Fonction qui échange la case (lig,col) avec la case vide */
+function move (lig,col) {
+if (
+((elig==lig) && ((col==ecol-1)||(col==ecol+1)))
+|| ((ecol==col) && ((lig==elig-1)||(lig==elig+1)))
+) {
+/* mise jour du nombre de clics */
+nbclicks = nbclicks + 1;
+/* on récupère l'élément compteur */
+var noeud_compteur = document.getElementById('compteur');
+/* couper son fils */
+
+noeud_compteur.removeChild(noeud_compteur.childNodes[0]);
+/* créer un nouveau noeud textuel avec la valeur nbclicks */
+var compteur_txt;
+if (nbclicks==1) {
+compteur_txt = document.createTextNode('un seul coup joué');
+} else {
+compteur_txt = document.createTextNode(nbclicks + ' coups joués');
+}
+/* ajouter ce noeud textuel comme fils de l'élément compteur */
+noeud_compteur.appendChild(compteur_txt);
+/* on récupère les identifiants des deux <div> concernés */
+var bname = 'im'+lig+col;
+var ename = 'im'+elig+ecol;
+/* on récupère les noeuds correspondant ces 2 images */
+var bnode = document.getElementById(bname);
+var enode = document.getElementById(ename);
+/* on récupère l'image des 2 balises */
+var bvalue = bnode.src;
+var evalue = enode.src;
+/* on échange les images */
+bnode.src = evalue;
+enode.src = bvalue;
+/* on enlève le "focus" sur l'image cliqué */
+bnode.blur();
+/* on mémorise l'emplacement de la case vide */
+elig = lig;
+ecol = col;
+}
+}
+function array_search(what, where){
+var index_du_tableau=-1;
+for(var elt=0; elt<where.length;elt++){
+index_du_tableau++;
+if (where[elt] == what){
+return index_du_tableau;
+}
+index_du_tableau=-1;
+
+}
+return index_du_tableau
+}
+
+function InitialiserJeu(){
+var tab = Array(); //creation d'un tableau
+var Indice = 0; //indice d'image
+var Ligne, Colonne;
+while(Indice < 15){ //nbr des images = 15 et 1 champs vide
+do{
+var ValImag = parseInt(Math.random()*(1600/100)); //indice d'image
+var Valeur = array_search(ValImag, tab); //si l'image se trouve dans le tableau ou non
+}while( Valeur != -1); // jusqu'à l'image ne se trouve pas dans le tab
+tab.push(ValImag); //ajout de cet image dans le tab (à la fin => append)
+Ligne = parseInt(Indice / 4) + 1; //pos ligne
+Colonne = parseInt(Indice % 4) + 1; //pos col
+var Noeud = "im"+Ligne+Colonne;
+var bnode = document.getElementById(Noeud); //get the image that has that specific scheme
+Indice++;
+bnode.setAttribute('src',"images\\im"+ValImag+".jpg"); //modify the source
+}
+}
+</script>
+</head>
+<body onload="InitialiserJeu();">
+<h1>Jeu </h1>
+<p id="compteur">Aucun coup joué</p>
+<div id="jeu">
+<div class="row">
+<img id="im11" class="image" src="images\im1.jpg" onclick="move(1,1);">
+<img id="im12" class="image" src="images\im2.jpg" onclick="move(1,2);">
+<img id="im13" class="image" src="images\im3.jpg" onclick="move(1,3);">
+<img id="im14" class="image" src="images\im4.jpg" onclick="move(1,4);">
+</div>
+<hr>
+<div class="row">
+<img id="im21" class="image" src="images\im5.jpg" onclick="move(2,1);">
+<img id="im22" class="image" src="images\im6.jpg" onclick="move(2,2);">
+<img id="im23" class="image" src="images\im7.jpg" onclick="move(2,3);">
+<img id="im24" class="image" src="images\im8.jpg" onclick="move(2,4);">
+</div>
+<hr>
+<div class="row">
+<img id="im31" class="image" src="images\im9.jpg" onclick="move(3,1);">
+<img id="im32" class="image" src="images\im10.jpg" onclick="move(3,2);">
+<img id="im33" class="image" src="images\im11.jpg" onclick="move(3,3);">
+<img id="im34" class="image" src="images\im12.jpg" onclick="move(3,4);">
+</div>
+<hr>
+<div class="row">
+<img id="im41" class="image" src="images\im13.jpg" onclick="move(4,1);">
+<img id="im42" class="image" src="images\im14.jpg" onclick="move(4,2);">
+<img id="im43" class="image" src="images\im15.jpg" onclick="move(4,3);">
+<img id="im44" class="image" src="images\im16.jpg" onclick="move(4,4);">
+</div>
+<hr>
+</div>
+</body>
+</html>

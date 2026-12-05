@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC4</title>
+    <script>
+        function inverse(ch) {
+            alert(ch.split('').reverse().join(''));
+            ch1 = "";
+            for(i = ch.length-1; i >= 0 ; i--){
+                ch1 = ch1 + ch.charAt(i);
+            }
+            alert("Methode de boucle: "+ch1);
+        }
+    </script>
+</head>
+<body>
+    chaine: <input type="text" id="ch" onblur="inverse(document.getElementById('ch').value)">
+</body>
+</html>

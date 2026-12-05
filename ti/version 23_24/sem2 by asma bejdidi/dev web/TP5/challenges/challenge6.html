@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge 6</title>
+    <script>
+        function longestWord(input) {
+            var words = input.split(' ');
+            var longest = '';
+
+            for (var i = 0; i < words.length; i++) {
+                if (words[i].length >= longest.length) {
+                    longest = words[i];
+                }
+            }
+
+            return longest;
+        }
+
+        function findLongestWord() {
+            var input = document.getElementById("words").value;
+            var longest = longestWord(input);
+            alert("The longest word is: " + longest);
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #102C57;
+            margin-top: 180px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form {
+            background-color: #DAC0A3;
+            color: #102C57;
+            width: 500px;
+            height: 200px;
+            padding-top: 100px;
+            font-size: x-large;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            border-radius: 20px;
+        }
+
+        input {
+            background-color: #102C57;
+            border: #102C57;
+            border-radius: 5px;
+            height: 30px;
+            color: aliceblue;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #102C57;
+            border: #102C57;
+            border-radius: 5px;
+            height: 30px;
+            color: aliceblue;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <form>
+            Saisir la chaîne de mots:<input type="text" id="words">
+            <br>
+            <br>
+            <button onclick="findLongestWord()">Trouver le mot le plus long</button>
+        </form>
+    </center>
+</body>
+</html>

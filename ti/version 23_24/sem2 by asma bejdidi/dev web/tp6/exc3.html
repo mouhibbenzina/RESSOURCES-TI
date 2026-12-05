@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC3</title>
+</head>
+<body>
+    <h1>Calcul du Nombre de Vendredis 13 dans une Année</h1>
+
+    <label for="year">Année :</label>
+    <input type="number" id="year" min="1900" max="2100">
+    <button onclick="calculate()">Calculer</button>
+
+    <div id="result"></div>
+
+    <script>
+        function nombreVendredis13(annee) {
+            nbVendredis13 = 0;
+            for ( mois = 0; mois < 12; mois++) {
+                date = new Date(annee, mois, 13);
+                if (date.getDay() == 5) {
+                    nbVendredis13++;
+                }
+            }
+            return nbVendredis13;
+        }
+
+        function calculate() {
+            year = parseInt(document.getElementById("year").value);
+            result = nombreVendredis13(year);
+            document.getElementById("result").innerText = "Nombre de vendredis 13 en " + year + " : " + result;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exc7</title>
+</head>
+<body>
+    <script>
+        var x =prompt("Donner N1:");
+        var y =prompt("Donner N2:");
+        var z =prompt("Donner N3:");
+        var w =prompt("Donner N4:");
+        var item = [x,y,z,w];
+        document.write(x+" | "+y+" | "+z+" | "+w);
+        document.write("<br>");
+        var randomIndex = Math.floor(Math.random() * 5);
+        document.write("Le numéro choisi est : "+item[randomIndex]);
+        
+        //var randomIndex = Math.floor(Math.random() * 5);
+        //document.write(randomIndex);
+    </script>
+</body>
+</html>

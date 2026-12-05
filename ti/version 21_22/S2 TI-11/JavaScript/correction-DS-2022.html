@@ -1,0 +1,68 @@
+<html> <!--10PTS-->
+
+<head> 
+	<style>
+		h1{text-align:center;
+			}
+		#bouton{display:inline-block; 
+				text-align:center;
+				margin-left:170px;
+				}
+		label{ display:inline-block;
+			   width:100px; 
+			   font-weight:bold;}
+		
+	</style>
+</head>
+
+<body>
+<h1>Calculatrice</h1> 
+
+<form> 
+<label>X:</label> <input type="number" id="x" required><br><br>
+<label>Y:</label> <input type="number" id="y" required><br><br>
+<label>Type:</label>
+	<input type=radio id="add" name="operateur" value="addition">add 
+	<input type=radio id="mul" name="operateur" value="multiplication">mul
+	<input type=radio id="div" name="operateur" value="division">div
+	<input type=radio id="sous" name="operateur" value="soustraction">sous<br><br> 
+	
+<input type="submit" id="bouton" value="Valider" > <br><br>
+
+<label>Résultat:</label> <input type="number" id="result"><br>
+<label>Type:</label> <input type="text" id="type">
+</form>
+	
+
+</body>
+<script> 
+operator=document.querySelectorAll("input[type='radio']"); 
+type=document.getElementById("type");
+result=document.getElementById("result");
+x=document.getElementById("x");
+y=document.getElementById("y");
+
+y.addEventListener('change',function(e){	
+		if (e.target.value==0)
+			{e.target.value="";
+			e.target.focus();
+			alert("Entrez un nombre Y différent de 0");
+			}
+	})
+document.getElementById("bouton").addEventListener('click',function(e){ 
+	for(i=0;i<operator.length;i++){
+		if (operator[i].checked==true){
+			type.value=operator[i].value;
+			switch(operator[i].value){
+				case "addition":result.value=parseInt(x.value)+parseInt(y.value);break;
+				case "multiplication":result.value=x.value*y.value;break;
+				case "division":result.value=x.value/y.value;break;
+				case "soustraction":result.value=x.value-y.value;break;
+			}
+		e.preventDefault(); //pour arrêter le comportement par défaut du bouton submit
+		}
+	}
+});
+
+</script>
+</html>

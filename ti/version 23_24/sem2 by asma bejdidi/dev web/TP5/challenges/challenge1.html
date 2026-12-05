@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>challenge 1</title>
+</head>
+<script>
+    function stringClean(){
+        ch = document.getElementById('ch').value;
+        numbers ="0123456789";
+        i = 0;
+        while(i < ch.length){
+            if(numbers.includes(ch.charAt(i))){
+                ch = ch.substring(0,i)+ch.substring(i+1);
+                i--;
+            }
+            i++;
+        }
+        alert("La chaine est: " + ch);
+    }
+</script>
+<style>
+   body{
+    background-color: #102C57;
+    margin-top: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+   form{
+    background-color: #DAC0A3;
+    color: #102C57;
+    width: 500px;
+    height: 200px;
+    padding-top: 100px;
+    font-size: x-large;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 20px;
+   }
+   input{
+    background-color: #102C57;
+    border: #102C57;
+    border-radius: 5px;
+    height: 30px;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+   }
+   button{
+    background-color: #102C57;
+    border: #102C57;
+    border-radius: 5px;
+    height: 30px;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+   }
+</style>
+<body>
+    <center>
+        <form>
+                Saisir la chaine:<input type="text" id="ch">
+            <br>
+            <br>
+            <button onclick="stringClean()">Clean</button>
+        </form>
+    </center>
+</body>
+</html>

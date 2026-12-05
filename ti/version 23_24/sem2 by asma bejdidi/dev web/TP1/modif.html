@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .rouge { color: red; }
+    .vert { color: green; }
+</style>
+<body>
+    <p id="monPara">bonjour</p> 
+    <p class="rouge">rouge</p> 
+    <p class="vert">vert</p>
+    <button onclick="foncRouge()">Rouge</button>
+    <button onclick="foncVert()">Vert</button>
+    <script> 
+    var monPara = document.getElementById("monPara");
+    monPara.classList.add("rouge");
+    function foncRouge() {
+        monPara.classList.remove("vert");
+        monPara.classList.add("rouge");
+
+        //pour changer le contenu
+        monPara.innerHTML = "Rouge";
+
+    }
+    function foncVert() {
+        monPara.classList.remove("rouge");
+        monPara.classList.add("vert");
+
+        //pour changer le contenu
+        monPara.innerHTML = "Vert";
+    }
+    </script>
+</body>
+</html>

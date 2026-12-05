@@ -1,0 +1,2 @@
+week=["monday","tuseday","wedensday","thursday","friday","saturday","sunday"]
+print week[0:5]

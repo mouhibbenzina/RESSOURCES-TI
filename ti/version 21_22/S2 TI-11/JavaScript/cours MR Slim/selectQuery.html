@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="">
+        <meta name="author" content="">
+        <title>Home</title>
+    </head>
+    <body>
+        <div id="myzone"></div>
+        <button class="btn">Write HTML</button>
+        <button class="btn">Write Text</button>
+
+        <p id="p">
+            default
+        </p>
+        <script>
+            
+            document.querySelectorAll('.btn').forEach(item => {
+                item.addEventListener('click', function(event) {
+                    var p = document.getElementById("p");
+                    p.innerHTML = event.target.textContent;
+                })
+              })
+
+            
+        </script>
+    </body>
+</html>

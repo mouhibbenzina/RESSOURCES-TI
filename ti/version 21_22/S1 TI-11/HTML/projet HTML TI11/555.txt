@@ -1,0 +1,49 @@
+<html>
+<head> 
+<title>projet</title>
+<link rel="stylesheet" href="style2.css" />
+</head>
+
+<body>
+<div id="entete">
+  <img src="iset.jpg">
+ <h1>Bienvenue a ISET Zaghouan</h1>
+</div>
+
+<div id="main">
+ <div id="menu">
+     <br>
+   <div id="liens">
+       <h3>liens</h3>
+       <a href="projet.html">paragraph</a> <br>
+       <a href="projet2.html">formulaire</a>
+   </div>
+   <br>
+   <div id="actualités">
+    <h3>actualites</h3>
+   </div>
+ </div>
+
+ <div id="contenu">
+     <!--folating image-->
+     <fieldset id="fieldset_img">
+     <div id="division">
+     
+      <div id="picture">
+         <img src="Bureau/OIP.jfif" alt="bill gates">
+      </div>
+      <div id="paragraph">
+        <h2 align="center">floating image</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione asperiores praesentium provident molestias pariatur deleniti a officia atque natus dolor saepe fuga, ducimus nemo, iste dolore earum ut, quae unde.</p>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consequatur tenetur deleniti harum aperiam. Fugiat fugit, tempore cupiditate ad laudantium mollitia illo unde facilis maxime neque ullam corporis, voluptates ipsum eum!</p>
+      </div> 
+     </div>
+     </fieldset>
+ </div>
+</div>
+
+<div id="footer">
+ 
+</div>
+</body>
+</html>

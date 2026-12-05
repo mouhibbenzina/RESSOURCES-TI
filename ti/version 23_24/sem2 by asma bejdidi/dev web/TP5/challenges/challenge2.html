@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>challenge 2</title>
+</head>
+<script>
+    function calculateTip() { 
+        var nbr = document.getElementById('nbr').value;
+        var rating = document.getElementById('service').value;
+        var tip = 0;
+        switch(rating){
+            case "terrible":
+                tip = 0;
+                break;
+            case "poor":
+                tip = 5;
+                break;
+            case "good":
+                tip = 10;
+                break;
+            case "great":
+                tip = 15;
+                break;
+            case "excellent":
+                tip = 20;
+                break;
+            default:
+                return "Rating not recognised";
+        }
+        var total = Math.ceil(parseInt(nbr) * tip / 100);
+        alert("Montant du pourboire: " + total);
+    }
+</script>
+
+
+<style>
+   body{
+    background-color: #102C57;
+    margin-top: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+   form{
+    background-color: #DAC0A3;
+    color: #102C57;
+    width: 500px;
+    height: 200px;
+    padding-top: 100px;
+    font-size: x-large;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 20px;
+   }
+   input{
+    background-color: #102C57;
+    border: #102C57;
+    border-radius: 5px;
+    height: 30px;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+   }
+   button{
+    background-color: #102C57;
+    border: #102C57;
+    border-radius: 5px;
+    height: 30px;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+   }
+</style>
+<body>
+    <center>
+        <form>
+                Saisir le pourboire:<input type="number" id="nbr">
+            <br>
+            <br>
+            <label for="service">Qualité du service: </label>
+            <select id="service">
+                <option value="terrible">Terrible</option>
+                <option value="poor">Poor</option>
+                <option value="good">Good</option>
+                <option value="great">Great</option>
+                <option value="excellent">Excellent</option>
+            </select>   
+            <br>
+            <br>
+            <button onclick="calculateTip()">Calculer</button>
+        </form>
+    </center>
+</body>
+</html>

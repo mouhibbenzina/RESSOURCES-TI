@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC3</title>
+    <script>
+        function removeChar(){
+            ch = document.getElementById("ch").value;
+            alert(ch.substring(1,ch.length-1));
+        }
+    </script>
+</head>
+<body>
+    chaine: <input type="text" id="ch" onblur="removeChar()">
+</body>
+</html>

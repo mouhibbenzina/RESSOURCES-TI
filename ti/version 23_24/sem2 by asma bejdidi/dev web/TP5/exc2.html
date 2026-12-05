@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC2</title>
+    <script>
+        function nbre(){
+            ch = document.getElementById("ch").value;
+            var nbr = 0;
+            for(i = 0; i < ch.length; i++){
+                if(ch.charAt(i) == "e"){
+                    nbr++;
+                }
+            }
+            alert("Nbr d'e : "+ nbr);
+        }
+    </script>
+</head>
+<body>
+    chaine: <input type="text" id="ch" onblur="nbre()">
+</body>
+</html>

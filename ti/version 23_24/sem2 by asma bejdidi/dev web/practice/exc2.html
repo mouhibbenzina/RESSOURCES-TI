@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC2</title>
+</head>
+<body>
+    <script>
+        function sommentier(d, f) {
+        var somme = 0;
+        for (i = d; i <= f; i++) {
+            somme += i;
+        }
+        document.write("La somme des entiers entre " + d + " et " + f + " est " + somme);
+    }
+
+    function sommentiersp(d, f) {
+        var somme = 0;
+        for (i = d; i <= f; i++) {
+            if (i % 2 === 0) {
+                somme += i;
+            }
+        }
+        document.write("La somme des entiers pairs entre " + d + " et " + f + " est " + somme);
+    }
+
+    
+
+    d = parseInt(prompt("Entrez la valeur de d pour la somme des entiers :"));
+    f = parseInt(prompt("Entrez la valeur de f pour la somme des entiers :"));
+    sommentier(d, f);
+    sommentierp(d, f);
+    </script>
+</body>
+</html>

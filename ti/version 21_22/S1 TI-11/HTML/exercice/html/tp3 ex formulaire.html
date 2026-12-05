@@ -1,0 +1,46 @@
+<html>
+<head>
+    <title>formulaire HTML</title>
+    <h2>formulaire</h2>
+    <style>
+      fieldset {width:50%;
+          background-color:rgb(255, 174, 0);30%; 
+          border-radius: 2%;"}
+    </style>
+</head>
+<body  >
+    <fieldset id="oo">
+    <legend style=" background-color:rgb(248, 162, 50);"><b> vos donnée personelle</b></legend>
+    <form >
+     nom <input type="text" placeholder="votre nom"><br>
+     prénom <input type="text" placeholder="votre prénom"><br>
+     pseudonyme <input type="text" placeholder="votre pseudonyme" required><br>
+     mot de passe <input type="password" placeholder="votre mot de passe" required><br>
+     adresse email <input type="email" placeholder="votre email" required><br>
+     <table width="50%">
+    <tr>
+        <td> Genre </td>
+        <td><input type="radio" name="sexe" >Homme <br> <input type="radio" name="sexe">Femme<br> </td>
+    </tr>
+     </table>
+    date de naissance <input type="date"><br>
+    lieu de naissance <input type="text"><br>
+    votre situation <select> 
+                       <option> célibataire</option>
+                       <option> en couple</option>
+                       <option> pacsé</option>
+                       <option> marié</option>
+                    </select> <br>
+    numéro de téléphone <input type="tel" class="number"><br> 
+    niveau en HTML <input type="range"> <br>
+    <fieldset style=" background-color:aqua;30%;width:90% ; border-radius: 5%;">
+      <legend style=" background-color:rgb(248, 162, 50);"><b> connaissances</b></legend>
+      <input type="checkbox">HTML  <input type="checkbox">CSS  <input type="checkbox">Java Script  <input type="checkbox">python
+    </fieldset> <br>  
+
+    <input  type="submit" value="Je m'inscris!">
+    </form>
+    </fieldset>
+    
+</body>
+</html>

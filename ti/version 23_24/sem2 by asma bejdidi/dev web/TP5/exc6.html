@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC6</title>
+    <script>
+        function supprimerCar(ch,i){
+            i = parseInt(i);
+            if(i < 0 || i >= ch.length){
+                alert("Donner un indice correct");
+            }
+            else{
+                alert(ch.substring(0,i)+ch.substring(i+1));
+            }
+    }
+    </script>
+</head>
+<body>
+    Indice: <input type="text" id="i">
+    Chaine: <input type="text" id="ch" onblur="supprimerCar(document.getElementById('ch').value,document.getElementById('i').value)">
+</body>
+</html>

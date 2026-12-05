@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC4</title>
+</head>
+<body>
+    <script>
+        function mois(num){
+            switch(num){
+                case 1:
+                    return "Janvier";
+                    break;
+                case 2:
+                    return "Février";
+                    break;
+                case 3:
+                    return "Mars";
+                    break;
+                case 4:
+                    return "Avril";
+                    break;
+                case 5:
+                    return "Mai";
+                    break;
+                case 6:
+                    return "Juin";
+                    break;
+                case 7:
+                    return "Juillet";
+                    break;
+                case 8:
+                    return "Août";
+                    break;
+                case 9:
+                    return "Septembre";
+                    break;
+                case 10:
+                    return "Octobre";
+                    break;
+                case 11:
+                    return "Novembre";
+                    break;
+                case 12:
+                    return "Décembre";
+                    break;
+            }
+        }
+
+        var num = parseInt(prompt("Donner un numero entre 1 et 12:"));
+        while(num < 1 || num > 12){
+            var num = parseInt(prompt("Vérifier que le numero est entre 1 et 12:"));
+        }
+        console.log("Le mois est "+mois(num));
+    </script>
+</body>
+</html>

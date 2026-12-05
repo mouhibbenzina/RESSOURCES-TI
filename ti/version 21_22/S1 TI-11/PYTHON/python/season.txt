@@ -1,0 +1,6 @@
+hiver=["decembre", "janvier", "fevrier"]
+printemps=["mars","avril","may"]
+ete=["juin","july","aute"]
+automn=["septebre","october"," november"]
+season=[hiver,printemps,ete,automn]
+print(season[2]

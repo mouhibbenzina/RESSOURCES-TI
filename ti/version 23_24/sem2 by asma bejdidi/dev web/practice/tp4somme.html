@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>somme</title>
+</head>
+<body>
+    <script>
+        function somme(nbr1, nbr2,nbr3) {
+            var somme = parseInt(nbr1) + parseInt(nbr2) + parseInt(nbr3);
+            return somme;
+        }
+        function moyenne(nbr1, nbr2,nbr3) {
+            var somme = parseInt(nbr1) + parseInt(nbr2) + parseInt(nbr3);
+            var moyenne = somme/3;
+            return moyenne;
+        }
+
+        var nbr1 = prompt("Donner un entier: ");
+        var nbr2 = prompt("Donner un entier: ");
+        var nbr3 = prompt("Donner un entier: ");
+
+        console.log("La somme est: "+somme(nbr1,nbr2,nbr3));
+        console.log("La moyenne est: "+moyenne(nbr1,nbr2,nbr3));
+    </script>
+</body>
+</html>

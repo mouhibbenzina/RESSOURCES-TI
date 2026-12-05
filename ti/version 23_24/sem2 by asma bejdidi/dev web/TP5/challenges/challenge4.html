@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>challenge 4</title>
+    <script>
+        String.prototype.toJadenCase = function() {
+            return this.split(' ').map(function(word) {
+                return word.charAt(0).toUpperCase() + word.slice(1);
+            }).join(' ');
+        };
+
+        function toJadenCase() {
+            var input = document.getElementById("ch").value;
+            var jadenCaseString = input.toJadenCase();
+
+            alert(jadenCaseString);
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #102C57;
+            margin-top: 180px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form {
+            background-color: #DAC0A3;
+            color: #102C57;
+            width: 500px;
+            height: 200px;
+            padding-top: 100px;
+            font-size: x-large;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            border-radius: 20px;
+        }
+
+        input {
+            background-color: #102C57;
+            border: #102C57;
+            border-radius: 5px;
+            height: 30px;
+            color: aliceblue;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #102C57;
+            border: #102C57;
+            border-radius: 5px;
+            height: 30px;
+            color: aliceblue;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <form>
+            Saisir la chaine:<input type="text" id="ch">
+            <br>
+            <br>
+            <button onclick="toJadenCase()">Convertir</button> <!-- Changed from "Accum" to "Convertir" -->
+        </form>
+    </center>
+</body>
+</html>

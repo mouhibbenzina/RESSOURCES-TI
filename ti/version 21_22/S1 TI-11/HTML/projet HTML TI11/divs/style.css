@@ -1,0 +1,29 @@
+#entete, #menu, #contenu, #footer {
+padding:1px 0;
+}
+#entete {
+background-color:#FF9900;
+text-align:center;
+height:10%
+}
+#main {
+max-width:100%;
+margin:auto;
+}
+#menu  {
+float:left;
+width:240px;
+background-color:#FF3366;
+height:80%
+}
+#contenu {
+margin-left:245px;
+background-color:#9966FF;
+height:80%
+}
+#footer {
+background-color:#669933;
+text-align:center;
+clear:both;
+height:10%
+}

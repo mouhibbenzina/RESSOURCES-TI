@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge 5</title>
+    <script>
+        function findShort(input) {
+            var words = input.split(' ');
+            var shortestLength = Number.MAX_SAFE_INTEGER;
+            
+            for (var i = 0; i < words.length; i++) {
+                if (words[i].length < shortestLength) {
+                    shortestLength = words[i].length;
+                }
+            }
+            
+            return shortestLength;
+        }
+
+        function findShortestLength() {
+            var input = document.getElementById("words").value;
+            var shortestLength = findShort(input);
+            alert("The shortest word length is: " + shortestLength);
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #102C57;
+            margin-top: 180px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form {
+            background-color: #DAC0A3;
+            color: #102C57;
+            width: 500px;
+            height: 200px;
+            padding-top: 100px;
+            font-size: x-large;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            border-radius: 20px;
+        }
+
+        input {
+            background-color: #102C57;
+            border: #102C57;
+            border-radius: 5px;
+            height: 30px;
+            color: aliceblue;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #102C57;
+            border: #102C57;
+            border-radius: 5px;
+            height: 30px;
+            color: aliceblue;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <form>
+            Saisir la chaîne de mots:<input type="text" id="words">
+            <br>
+            <br>
+            <button onclick="findShortestLength()">Trouver la longueur la plus courte</button>
+        </form>
+    </center>
+</body>
+</html>

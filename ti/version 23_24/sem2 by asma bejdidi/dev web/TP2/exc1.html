@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC1</title>
+</head>
+<body onmouseover="change()" onmouseout="change2()">
+    <img src="img1.jpeg" id="img1">
+    <script>
+        function change(){
+            var img1 = document.getElementById("img1");
+            img1.src = "img2.png";
+        }
+        function change2(){
+            var img2 = document.getElementById("img1");
+            img2.src = "img1.jpeg";
+        }
+    </script>
+</body>
+</html>

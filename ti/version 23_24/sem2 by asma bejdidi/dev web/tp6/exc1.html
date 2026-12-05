@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXC1</title>
+</head>
+<script type="text/javascript">
+    function calcul(){
+        date = new Date();
+        dnaiss = document.getElementById('age').value;
+        date2 = new Date(dnaiss);
+        age = date.getFullYear() - date2.getFullYear();
+        if(date2.getMonth() > date.getMonth() || (date2.getMonth() == date.getMonth() && date2.getDate() > date.getDate())){
+            age--;
+        }
+        document.getElementById('ans').value = age.toString();
+
+        ch = age.toString() +" ans "+ Math.abs(date2.getMonth() - date.getMonth()).toString()+" mois";
+        document.getElementById('complet').value = ch;
+    }
+</script>
+<body>
+    <center>
+        <form>
+            <fieldset style="width: 300px;">
+                <legend>Calcul d'age</legend>
+                Date de naissance: <input type="date" id="age">
+                <br><br>
+                <input type="button" value="Calculez votre age" onclick="calcul()">
+                <br><br>
+                Votre age en ans: <input type="text" readonly id="ans">
+                <br><br>
+                Votre age complet: <input type="text" readonly id="complet">
+            </fieldset>
+        </form>
+    </center>
+</body>
+</html>
